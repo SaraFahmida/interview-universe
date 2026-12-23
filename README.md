@@ -63,3 +63,9 @@ The practice rubric weights required skills 40%, examples 30%, clarity 20%, and 
 - Do not commit `.env`, API keys, sample résumés, screenshots of private data, or generated reports. The included configuration file contains only a placeholder.
 - API availability, pricing, model behavior and limits may vary. Review generated content against the original information before use.
 - All five Python files passed syntax validation, and the initial page of the final app loaded without exceptions in a Streamlit AppTest on Python 3.12. Live API requests and a full interview run were not performed in this verification.
+
+## Hosted public demonstration
+
+For Streamlit Community Cloud, use the entrypoint `portfolio_demo.py` with Python 3.12. No app-owner API key or hosting secret is required. The default screen uses an explicitly labeled fictional walkthrough, including a static comparison and fixed practice prompts. No AI request runs in that view. The optional live AI page is based on the original final stage, with the visitor's own password-masked OpenRouter key and explicit external-processing consent. The public version never reads a host-owned key. Visitors should use fictional or redacted documents: file upload occurs on the hosted server and live AI inputs go to OpenRouter and its model provider. No provider test has been performed without an authorized key.
+
+Local smoke testing on Python 3.12 with Streamlit 1.69.0 and OpenAI SDK 2.54.0 passed startup, navigation, fixed-prompt switching, sample practice response controls, live page startup, and visitor-key consent gating. No external AI requests were made.
