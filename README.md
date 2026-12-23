@@ -1,5 +1,7 @@
 # Interview Universe
 
+**[Open the live browser demo](https://interview-universe-shara.convivialfoxglove2.chatgpt.site)** — A key-free Streamlit walkthrough with explicitly fictional, hand-authored examples and fixed practice prompts. The original AI backend is not hosted; the first visit loads a browser-based Python runtime.
+
 A university Generative AI coursework project developed with AI-assisted coding: an interactive interview-preparation app that compares a résumé to a target job description, suggests tailored content, conducts a mock interview, and provides structured feedback.
 
 ## Features
