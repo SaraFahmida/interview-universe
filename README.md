@@ -1,6 +1,6 @@
 # Interview Universe
 
-A university Generative AI course group project: an interactive interview-preparation app that compares a résumé to a target job description, suggests tailored content, conducts a mock interview, and provides structured feedback.
+A university Generative AI coursework project developed with AI-assisted coding: an interactive interview-preparation app that compares a résumé to a target job description, suggests tailored content, conducts a mock interview, and provides structured feedback.
 
 ## Features
 
@@ -46,7 +46,7 @@ Stage 1 does not call the API and can be used without an API key. Other stages r
 | `stage4_interview.py` | Interview personas with conversation memory |
 | `stage5_evaluation.py` | Final interface, interview practice and evaluation |
 
-All five staged Python files are preserved from the original course-project archive.
+The repository includes all five development stages, from the initial input flow to the final application.
 
 ## Walkthrough
 
@@ -62,4 +62,4 @@ The practice rubric weights required skills 40%, examples 30%, clarity 20%, and 
 - This app sends CV/job-description text and interview content to an external AI API when you request AI features. For a demo, use fictional or redacted details; never upload an actual résumé or other third-party personal information without permission.
 - Do not commit `.env`, API keys, sample résumés, screenshots of private data, or generated reports. The included configuration file contains only a placeholder.
 - API availability, pricing, model behavior and limits may vary. Review generated content against the original information before use.
-- All five recovered Python files passed syntax validation, and the initial page of the final app loaded without exceptions in a Streamlit AppTest on Python 3.12. Live API requests and a full interview run were not performed during portfolio preparation.
+- All five Python files passed syntax validation, and the initial page of the final app loaded without exceptions in a Streamlit AppTest on Python 3.12. Live API requests and a full interview run were not performed in this verification.
